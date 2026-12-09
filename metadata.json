@@ -1,0 +1,6 @@
+{
+  "name": "NEXA AI",
+  "description": "Your Personal Intelligence Workspace — conversational AI assistant, smart notes, task management, and AI writing studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
